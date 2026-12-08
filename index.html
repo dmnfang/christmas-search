@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Christmas Search</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lexend:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/clr.css">
+  <link rel="stylesheet" href="css/christmas-search.css">
+</head>
+<body>
+  <div id="root" data-s="setup">
+    <div class="topbar">
+      <div class="title" id="title">Christmas Search</div>
+      <div class="topbar-mid teams" id="teams"></div>
+      <div class="topbar-right">
+        <button class="topbar-action" id="nextBtn">Next round</button>
+        <button class="topbar-action secondary" id="stopBtn">Stop</button>
+        <button class="topbar-action" id="againBtn">Keep playing</button>
+        <button class="topbar-action secondary" id="setupBtn">Settings</button>
+        <button class="icon-btn" id="fsBtn" aria-label="Full screen"></button>
+      </div>
+    </div>
+
+    <section class="screen on" id="setup">
+      <div class="setup-body"><div class="setup-panel">
+        <div class="panel-title">Settings</div>
+        <div class="settings-scroll">
+          <div class="settings-block"><div class="settings-label">Play as</div><div class="toggle-group" id="segPlay"></div></div>
+          <div class="settings-block" id="teamsBlock"><div class="settings-label">Teams</div><div class="toggle-group" id="segTeams"></div></div>
+          <div class="settings-block"><div class="settings-label">Labels on items</div><div class="toggle-group" id="segLabel"></div></div>
+        </div>
+        <button class="launch-btn" id="startBtn">Start</button>
+      </div></div>
+    </section>
+
+    <section class="screen" id="game">
+      <div class="board" id="board"></div>
+      <div class="modal" id="modal"><div class="modal-card">
+        <div class="modal-title">Find this!</div>
+        <div class="modal-pic"><img id="mImg" alt=""></div>
+        <button class="target-start-btn" id="goBtn">Go!</button>
+      </div></div>
+    </section>
+
+    <section class="screen" id="score">
+      <div class="body"><ul class="score-list" id="rows"></ul></div>
+    </section>
+  </div>
+  <canvas id="cf"></canvas>
+  <script src="js/icons.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
